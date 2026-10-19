@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.output/
+.vercel/
+.grok/
+redesign.diff
+*.tgz
+attachments/*.zip

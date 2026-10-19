@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "کریپتویار — Cryptoyar",
+      "hasCanvas": false,
+      "bodyTextLen": 137,
+      "bodyTextHash": "65cc794fd9640c8181b3eb4f76e786a007f142e18f85d2b7e87d6ae2f3f32a5f",
+      "bodyTextPrefix": "ورود به کریپتویار حساب با گوگل، ایکس، یا ایمیل. داده‌ات روی همین",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "کریپتویار — Cryptoyar",
+      "hasCanvas": false,
+      "bodyTextLen": 137,
+      "bodyTextHash": "65cc794fd9640c8181b3eb4f76e786a007f142e18f85d2b7e87d6ae2f3f32a5f",
+      "bodyTextPrefix": "ورود به کریپتویار حساب با گوگل، ایکس، یا ایمیل. داده‌ات روی همین",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
