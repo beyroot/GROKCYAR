@@ -17,7 +17,7 @@ This is **not** financial advice and is **not** a live brokerage. Market figures
 ## Status notes
 
 - There was no root `README.md` in the repository when this draft was prepared.
-- The checked-in `.gitignore` is minimal and **`node_modules` is currently tracked**. Cleaning that up (and ignoring `.env`) is a planned hygiene fix; do not treat the committed dependency tree as the intended source layout.
+- `node_modules/` and `.env` files are ignored by git; install dependencies with `npm ci`.
 - The private sibling workspace `beyroot/grokcyab` already ignores `node_modules/` and `.env`.
 
 ## Development
