@@ -21,7 +21,6 @@ The following are intended commitments, not current facts, unless noted otherwis
 
 ## Planned hygiene specific to this repository
 
-- Expand `.gitignore` so it includes at least `node_modules/`, `.env`, and `.env.*` (the current file does not).
-- Stop tracking the committed `node_modules` tree and republish the repo as source + lockfile only.
-- Add a root README (drafted in this folder).
+- Done: `.gitignore` covers `node_modules/`, `.env`, and `.env.*`, and the `node_modules` tree is no longer tracked (source + `package-lock.json` only).
+- Done: root README added.
 
